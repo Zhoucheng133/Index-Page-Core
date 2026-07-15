@@ -1,14 +1,15 @@
 module index_page_core
 
-go 1.23.4
-
-require github.com/mattn/go-sqlite3 v1.14.24
+go 1.25.0
 
 require (
-	github.com/gin-contrib/cors v1.7.3 // indirect
-	github.com/golang-jwt/jwt/v5 v5.2.1 // indirect
-	github.com/jaevor/go-nanoid v1.4.0 // indirect
+	github.com/gin-contrib/cors v1.7.3
+	github.com/golang-jwt/jwt/v5 v5.2.1
+	github.com/jaevor/go-nanoid v1.4.0
+	github.com/mattn/go-sqlite3 v1.14.24
 )
+
+require github.com/kr/text v0.2.0 // indirect
 
 require (
 	github.com/bytedance/sonic v1.12.9 // indirect
@@ -31,10 +32,10 @@ require (
 	github.com/twitchyliquid64/golang-asm v0.15.1 // indirect
 	github.com/ugorji/go/codec v1.2.12 // indirect
 	golang.org/x/arch v0.14.0 // indirect
-	golang.org/x/crypto v0.35.0 // indirect
-	golang.org/x/net v0.35.0 // indirect
-	golang.org/x/sys v0.30.0 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/crypto v0.52.0 // indirect
+	golang.org/x/net v0.54.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 	google.golang.org/protobuf v1.36.5 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
